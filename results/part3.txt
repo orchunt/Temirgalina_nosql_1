@@ -1,0 +1,41 @@
+--- 1. Без індексу ---
+стадії плану:        SORT <- COLLSCAN
+nReturned:           354
+totalKeysExamined:   0
+totalDocsExamined:   113999
+executionTimeMillis: 188
+
+--- 1. З індексом ---
+стадії плану:        FETCH <- IXSCAN(genre_popularity_danceability)
+nReturned:           354
+totalKeysExamined:   412
+totalDocsExamined:   354
+executionTimeMillis: 5
+
+--- 2. Без індексу ---
+стадії плану:        COLLSCAN
+nReturned:           16141
+totalKeysExamined:   0
+totalDocsExamined:   113999
+executionTimeMillis: 133
+
+--- 2. З індексом ---
+стадії плану:        FETCH <- IXSCAN(explicit_instrumentalness_speechiness)
+nReturned:           16141
+totalKeysExamined:   16602
+totalDocsExamined:   16141
+executionTimeMillis: 42
+
+--- 3. Без проєкції ---
+стадії плану:        FETCH <- IXSCAN(genre_popularity_danceability)
+nReturned:           317
+totalKeysExamined:   317
+totalDocsExamined:   317
+executionTimeMillis: 0
+
+--- 3. З проєкцією ---
+стадії плану:        PROJECTION_COVERED <- IXSCAN(genre_popularity_danceability)
+nReturned:           317
+totalKeysExamined:   317
+totalDocsExamined:   0
+executionTimeMillis: 0

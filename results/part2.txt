@@ -1,0 +1,927 @@
+=== Завдання 1. Треки для вечірки ===
+Усього знайдено: 7311
+Топ-10 за популярністю:
+[
+  {
+    track_name: 'Calm Down (with Selena Gomez)',
+    popularity: 92,
+    track_genre: 'pop',
+    artists: [
+      'Rema',
+      'Selena Gomez'
+    ],
+    audio_features: {
+      danceability: 0.801,
+      energy: 0.806
+    },
+    duration_sec: 239.3
+  },
+  {
+    track_name: 'LOKERA',
+    popularity: 91,
+    track_genre: 'latin',
+    artists: [
+      'Rauw Alejandro',
+      'Lyanno',
+      'Brray'
+    ],
+    audio_features: {
+      danceability: 0.834,
+      energy: 0.828
+    },
+    duration_sec: 195.3
+  },
+  {
+    track_name: 'LOKERA',
+    popularity: 91,
+    track_genre: 'latino',
+    artists: [
+      'Rauw Alejandro',
+      'Lyanno',
+      'Brray'
+    ],
+    audio_features: {
+      danceability: 0.834,
+      energy: 0.828
+    },
+    duration_sec: 195.3
+  },
+  {
+    track_name: 'Party',
+    popularity: 90,
+    track_genre: 'latino',
+    artists: [
+      'Bad Bunny',
+      'Rauw Alejandro'
+    ],
+    audio_features: {
+      danceability: 0.829,
+      energy: 0.799
+    },
+    duration_sec: 227.6
+  },
+  {
+    track_name: 'Party',
+    popularity: 90,
+    track_genre: 'reggaeton',
+    artists: [
+      'Bad Bunny',
+      'Rauw Alejandro'
+    ],
+    audio_features: {
+      danceability: 0.829,
+      energy: 0.799
+    },
+    duration_sec: 227.6
+  },
+  {
+    track_name: 'Party',
+    popularity: 90,
+    track_genre: 'reggae',
+    artists: [
+      'Bad Bunny',
+      'Rauw Alejandro'
+    ],
+    audio_features: {
+      danceability: 0.829,
+      energy: 0.799
+    },
+    duration_sec: 227.6
+  },
+  {
+    track_name: 'About Damn Time',
+    popularity: 89,
+    track_genre: 'hip-hop',
+    artists: [
+      'Lizzo'
+    ],
+    audio_features: {
+      danceability: 0.836,
+      energy: 0.743
+    },
+    duration_sec: 191.8
+  },
+  {
+    track_name: 'LA INOCENTE',
+    popularity: 89,
+    track_genre: 'latino',
+    artists: [
+      'Mora',
+      'Feid'
+    ],
+    audio_features: {
+      danceability: 0.757,
+      energy: 0.789
+    },
+    duration_sec: 202.2
+  },
+  {
+    track_name: 'One Kiss (with Dua Lipa)',
+    popularity: 89,
+    track_genre: 'pop',
+    artists: [
+      'Calvin Harris',
+      'Dua Lipa'
+    ],
+    audio_features: {
+      danceability: 0.791,
+      energy: 0.862
+    },
+    duration_sec: 214.8
+  },
+  {
+    track_name: 'One Kiss (with Dua Lipa)',
+    popularity: 89,
+    track_genre: 'house',
+    artists: [
+      'Calvin Harris',
+      'Dua Lipa'
+    ],
+    audio_features: {
+      danceability: 0.791,
+      energy: 0.862
+    },
+    duration_sec: 214.8
+  }
+]
+
+=== Завдання 2. Виконавці, у яких усі треки популярні (топ-20) ===
+[
+  {
+    track_count: 3,
+    artist: 'Harry Styles',
+    min_popularity: 89,
+    avg_popularity: 92
+  },
+  {
+    track_count: 5,
+    artist: 'Olivia Rodrigo',
+    min_popularity: 86,
+    avg_popularity: 87.4
+  },
+  {
+    track_count: 3,
+    artist: 'IVE',
+    min_popularity: 79,
+    avg_popularity: 84
+  },
+  {
+    track_count: 3,
+    artist: 'Morgan Wallen',
+    min_popularity: 81,
+    avg_popularity: 83.3
+  },
+  {
+    track_count: 5,
+    artist: 'One Direction',
+    min_popularity: 80,
+    avg_popularity: 83
+  },
+  {
+    track_count: 8,
+    artist: 'Lil Nas X',
+    min_popularity: 77,
+    avg_popularity: 82.8
+  },
+  {
+    track_count: 5,
+    artist: 'Måneskin',
+    min_popularity: 76,
+    avg_popularity: 82.6
+  },
+  {
+    track_count: 3,
+    artist: 'TV Girl',
+    min_popularity: 80,
+    avg_popularity: 81.7
+  },
+  {
+    track_count: 6,
+    artist: 'Mora',
+    min_popularity: 69,
+    avg_popularity: 80.3
+  },
+  {
+    track_count: 3,
+    artist: 'Luke Combs',
+    min_popularity: 79,
+    avg_popularity: 80.3
+  },
+  {
+    track_count: 3,
+    artist: 'Maroon 5',
+    min_popularity: 70,
+    avg_popularity: 79.7
+  },
+  {
+    track_count: 6,
+    artist: 'Mitski',
+    min_popularity: 75,
+    avg_popularity: 78.3
+  },
+  {
+    track_count: 3,
+    artist: 'Mark Ronson',
+    min_popularity: 74,
+    avg_popularity: 78.3
+  },
+  {
+    track_count: 4,
+    artist: 'LE SSERAFIM',
+    min_popularity: 75,
+    avg_popularity: 78
+  },
+  {
+    track_count: 3,
+    artist: 'Beach Bunny',
+    min_popularity: 73,
+    avg_popularity: 78
+  },
+  {
+    track_count: 5,
+    artist: 'Shubh',
+    min_popularity: 69,
+    avg_popularity: 77.8
+  },
+  {
+    track_count: 4,
+    artist: 'SZA',
+    min_popularity: 65,
+    avg_popularity: 77.8
+  },
+  {
+    track_count: 3,
+    artist: 'Jhay Cortez',
+    min_popularity: 75,
+    avg_popularity: 77.7
+  },
+  {
+    track_count: 3,
+    artist: 'Mother Mother',
+    min_popularity: 76,
+    avg_popularity: 77.3
+  },
+  {
+    track_count: 4,
+    artist: 'Tiago PZK',
+    min_popularity: 72,
+    avg_popularity: 77
+  }
+]
+
+=== Завдання 3. Нетипові треки (темп > середнє + 2σ по жанру) ===
+Жанрів: 114, нетипових треків усього: 3506
+Зведення по жанрах:
+  acoustic: avg_tempo=119, outlier_threshold=178.5, outlier_tracks=34
+  afrobeat: avg_tempo=119.2, outlier_threshold=171.8, outlier_tracks=50
+  alt-rock: avg_tempo=124.6, outlier_threshold=183.1, outlier_tracks=26
+  alternative: avg_tempo=122.2, outlier_threshold=183.3, outlier_tracks=33
+  ambient: avg_tempo=111.1, outlier_threshold=175.2, outlier_tracks=34
+  anime: avg_tempo=123.5, outlier_threshold=189.5, outlier_tracks=13
+  black-metal: avg_tempo=128.6, outlier_threshold=188.3, outlier_tracks=16
+  bluegrass: avg_tempo=126.6, outlier_threshold=179.7, outlier_tracks=41
+  blues: avg_tempo=116.6, outlier_threshold=177.9, outlier_tracks=35
+  brazil: avg_tempo=121.9, outlier_threshold=177.8, outlier_tracks=25
+  breakbeat: avg_tempo=133, outlier_threshold=183.3, outlier_tracks=11
+  british: avg_tempo=118.8, outlier_threshold=177.9, outlier_tracks=29
+  cantopop: avg_tempo=124.3, outlier_threshold=181.5, outlier_tracks=24
+  chicago-house: avg_tempo=123.9, outlier_threshold=145.7, outlier_tracks=20
+  children: avg_tempo=123.3, outlier_threshold=183.3, outlier_tracks=36
+  chill: avg_tempo=115.5, outlier_threshold=173.3, outlier_tracks=32
+  classical: avg_tempo=107.9, outlier_threshold=170, outlier_tracks=37
+  club: avg_tempo=123.3, outlier_threshold=175.5, outlier_tracks=49
+  comedy: avg_tempo=101, outlier_threshold=158, outlier_tracks=54
+  country: avg_tempo=124, outlier_threshold=187.5, outlier_tracks=22
+  dance: avg_tempo=120.1, outlier_threshold=170.7, outlier_tracks=54
+  dancehall: avg_tempo=112.9, outlier_threshold=171.4, outlier_tracks=81
+  death-metal: avg_tempo=123.8, outlier_threshold=181.5, outlier_tracks=36
+  deep-house: avg_tempo=120.9, outlier_threshold=144.7, outlier_tracks=20
+  detroit-techno: avg_tempo=126.6, outlier_threshold=147.1, outlier_tracks=28
+  disco: avg_tempo=122, outlier_threshold=160.4, outlier_tracks=31
+  disney: avg_tempo=112.1, outlier_threshold=176.1, outlier_tracks=34
+  drum-and-bass: avg_tempo=155.2, outlier_threshold=218.4, outlier_tracks=0
+  dub: avg_tempo=129.5, outlier_threshold=189, outlier_tracks=5
+  dubstep: avg_tempo=133.6, outlier_threshold=189.7, outlier_tracks=6
+  edm: avg_tempo=122, outlier_threshold=166.6, outlier_tracks=58
+  electro: avg_tempo=120.8, outlier_threshold=175.7, outlier_tracks=62
+  electronic: avg_tempo=122.9, outlier_threshold=171.7, outlier_tracks=41
+  emo: avg_tempo=127, outlier_threshold=189.2, outlier_tracks=14
+  folk: avg_tempo=118.5, outlier_threshold=174.8, outlier_tracks=38
+  forro: avg_tempo=140.4, outlier_threshold=197.9, outlier_tracks=1
+  french: avg_tempo=117.8, outlier_threshold=168, outlier_tracks=45
+  funk: avg_tempo=117.8, outlier_threshold=171.7, outlier_tracks=51
+  garage: avg_tempo=127, outlier_threshold=184.6, outlier_tracks=24
+  german: avg_tempo=117.5, outlier_threshold=176, outlier_tracks=31
+  gospel: avg_tempo=125.6, outlier_threshold=177.6, outlier_tracks=17
+  goth: avg_tempo=124.3, outlier_threshold=179.5, outlier_tracks=28
+  grindcore: avg_tempo=119.2, outlier_threshold=172.9, outlier_tracks=48
+  groove: avg_tempo=123.7, outlier_threshold=166, outlier_tracks=45
+  grunge: avg_tempo=129.3, outlier_threshold=190.4, outlier_tracks=23
+  guitar: avg_tempo=112, outlier_threshold=171, outlier_tracks=40
+  happy: avg_tempo=152.9, outlier_threshold=207, outlier_tracks=0
+  hard-rock: avg_tempo=125.4, outlier_threshold=182.4, outlier_tracks=27
+  hardcore: avg_tempo=125.4, outlier_threshold=192.1, outlier_tracks=27
+  hardstyle: avg_tempo=146.8, outlier_threshold=191.7, outlier_tracks=6
+  heavy-metal: avg_tempo=126.6, outlier_threshold=181.6, outlier_tracks=32
+  hip-hop: avg_tempo=116.8, outlier_threshold=175.5, outlier_tracks=40
+  honky-tonk: avg_tempo=116.6, outlier_threshold=175.4, outlier_tracks=35
+  house: avg_tempo=121.1, outlier_threshold=158.9, outlier_tracks=40
+  idm: avg_tempo=123.3, outlier_threshold=185.6, outlier_tracks=25
+  indian: avg_tempo=116.1, outlier_threshold=172.5, outlier_tracks=35
+  indie: avg_tempo=119.1, outlier_threshold=180.4, outlier_tracks=24
+  indie-pop: avg_tempo=120.2, outlier_threshold=180.5, outlier_tracks=27
+  industrial: avg_tempo=126.8, outlier_threshold=179.5, outlier_tracks=44
+  iranian: avg_tempo=114.8, outlier_threshold=184.9, outlier_tracks=28
+  j-dance: avg_tempo=114.9, outlier_threshold=175.1, outlier_tracks=62
+  j-idol: avg_tempo=136.1, outlier_threshold=192.6, outlier_tracks=17
+  j-pop: avg_tempo=124.6, outlier_threshold=188, outlier_tracks=27
+  j-rock: avg_tempo=128.5, outlier_threshold=192.2, outlier_tracks=22
+  jazz: avg_tempo=112.6, outlier_threshold=175.9, outlier_tracks=53
+  k-pop: avg_tempo=119.2, outlier_threshold=174, outlier_tracks=33
+  kids: avg_tempo=121.8, outlier_threshold=174.3, outlier_tracks=36
+  latin: avg_tempo=119.8, outlier_threshold=185.2, outlier_tracks=16
+  latino: avg_tempo=119.4, outlier_threshold=185.7, outlier_tracks=18
+  malay: avg_tempo=119.3, outlier_threshold=177.4, outlier_tracks=28
+  mandopop: avg_tempo=123.5, outlier_threshold=181.9, outlier_tracks=21
+  metal: avg_tempo=127.9, outlier_threshold=187.9, outlier_tracks=27
+  metalcore: avg_tempo=130.6, outlier_threshold=192.5, outlier_tracks=22
+  minimal-techno: avg_tempo=124.7, outlier_threshold=143.8, outlier_tracks=20
+  mpb: avg_tempo=120.2, outlier_threshold=179.6, outlier_tracks=34
+  new-age: avg_tempo=108, outlier_threshold=170.2, outlier_tracks=45
+  opera: avg_tempo=105.6, outlier_threshold=167.3, outlier_tracks=65
+  pagode: avg_tempo=126.9, outlier_threshold=187.5, outlier_tracks=7
+  party: avg_tempo=131.3, outlier_threshold=163.8, outlier_tracks=31
+  piano: avg_tempo=118.1, outlier_threshold=188.3, outlier_tracks=38
+  pop: avg_tempo=120.9, outlier_threshold=183, outlier_tracks=21
+  pop-film: avg_tempo=117.3, outlier_threshold=173.9, outlier_tracks=41
+  power-pop: avg_tempo=134.7, outlier_threshold=194.2, outlier_tracks=26
+  progressive-house: avg_tempo=125.1, outlier_threshold=148.8, outlier_tracks=27
+  psych-rock: avg_tempo=121.6, outlier_threshold=177.1, outlier_tracks=35
+  punk: avg_tempo=133.6, outlier_threshold=196.3, outlier_tracks=22
+  punk-rock: avg_tempo=132.2, outlier_threshold=194.1, outlier_tracks=22
+  r-n-b: avg_tempo=124, outlier_threshold=180.9, outlier_tracks=19
+  reggae: avg_tempo=119.9, outlier_threshold=186.5, outlier_tracks=15
+  reggaeton: avg_tempo=118.9, outlier_threshold=187.4, outlier_tracks=17
+  rock: avg_tempo=126.3, outlier_threshold=188.6, outlier_tracks=36
+  rock-n-roll: avg_tempo=120.4, outlier_threshold=180.6, outlier_tracks=42
+  rockabilly: avg_tempo=123.7, outlier_threshold=190.8, outlier_tracks=30
+  romance: avg_tempo=109.7, outlier_threshold=168.4, outlier_tracks=57
+  sad: avg_tempo=119.1, outlier_threshold=180.1, outlier_tracks=17
+  salsa: avg_tempo=119.9, outlier_threshold=186.8, outlier_tracks=24
+  samba: avg_tempo=118.1, outlier_threshold=176.2, outlier_tracks=17
+  sertanejo: avg_tempo=127.1, outlier_threshold=188.4, outlier_tracks=15
+  show-tunes: avg_tempo=114.4, outlier_threshold=176.2, outlier_tracks=29
+  singer-songwriter: avg_tempo=119.7, outlier_threshold=181.6, outlier_tracks=28
+  ska: avg_tempo=128.3, outlier_threshold=188.9, outlier_tracks=25
+  sleep: avg_tempo=84.6, outlier_threshold=173.9, outlier_tracks=22
+  songwriter: avg_tempo=119.7, outlier_threshold=181.6, outlier_tracks=28
+  soul: avg_tempo=114.6, outlier_threshold=171.5, outlier_tracks=57
+  spanish: avg_tempo=122.8, outlier_threshold=183.2, outlier_tracks=22
+  study: avg_tempo=111.8, outlier_threshold=182.9, outlier_tracks=13
+  swedish: avg_tempo=121.1, outlier_threshold=175.1, outlier_tracks=35
+  synth-pop: avg_tempo=122.9, outlier_threshold=168.1, outlier_tracks=51
+  tango: avg_tempo=114.6, outlier_threshold=160.9, outlier_tracks=49
+  techno: avg_tempo=128.3, outlier_threshold=159.7, outlier_tracks=55
+  trance: avg_tempo=133.3, outlier_threshold=163.3, outlier_tracks=35
+  trip-hop: avg_tempo=118.7, outlier_threshold=179.7, outlier_tracks=38
+  turkish: avg_tempo=120.4, outlier_threshold=179.6, outlier_tracks=31
+  world-music: avg_tempo=121.4, outlier_threshold=182.2, outlier_tracks=11
+Повний документ для першого жанру:
+{
+  outlier_tracks: [
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e8a9'),
+      track_name: 'Fast Car',
+      popularity: 61,
+      artists: [
+        'Boyce Avenue',
+        'Kina Grannis'
+      ],
+      audio_features: {
+        tempo: 204.961
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e930'),
+      track_name: 'Running Up That Hill (A Deal With God) - Acoustic',
+      popularity: 51,
+      artists: [
+        'Jonah Baker'
+      ],
+      audio_features: {
+        tempo: 203.816
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e95a'),
+      track_name: 'Wanted Man',
+      popularity: 59,
+      artists: [
+        'Mat Kearney'
+      ],
+      audio_features: {
+        tempo: 203.651
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eaf6'),
+      track_name: 'I Want It That Way - Acoustic Covers of Popular Songs',
+      popularity: 51,
+      artists: [
+        'Son&Dad',
+        'Filip Nordin'
+      ],
+      audio_features: {
+        tempo: 203.571
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ea89'),
+      track_name: 'As Long as You Love Me',
+      popularity: 54,
+      artists: [
+        'Erato',
+        'Charlotte Almgren'
+      ],
+      audio_features: {
+        tempo: 202.996
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e9b8'),
+      track_name: 'Longest Night',
+      popularity: 43,
+      artists: [
+        'Howie Day'
+      ],
+      audio_features: {
+        tempo: 202.098
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e749'),
+      track_name: 'All I Want For Christmas Is A Real Good Tan',
+      popularity: 0,
+      artists: [
+        'Chord Overstreet'
+      ],
+      audio_features: {
+        tempo: 202.019
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eaad'),
+      track_name: 'Sombody else - Acoustic',
+      popularity: 42,
+      artists: [
+        'Sara Farell'
+      ],
+      audio_features: {
+        tempo: 201.64
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e8c8'),
+      track_name: 'Wish List',
+      popularity: 46,
+      artists: [
+        'Canyon City'
+      ],
+      audio_features: {
+        tempo: 201.008
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e8f5'),
+      track_name: 'Anyone',
+      popularity: 53,
+      artists: [
+        'Bailey Jehl'
+      ],
+      audio_features: {
+        tempo: 199.805
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e980'),
+      track_name: '8 Track',
+      popularity: 28,
+      artists: [
+        'Get Dead'
+      ],
+      audio_features: {
+        tempo: 197.008
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eadb'),
+      track_name: 'Dance, Motherfucker, Dance!',
+      popularity: 27,
+      artists: [
+        'Violent Femmes'
+      ],
+      audio_features: {
+        tempo: 193.395
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e9ff'),
+      track_name: 'Pirates of the Caribbean Theme',
+      popularity: 30,
+      artists: [
+        'Eddie van der Meer'
+      ],
+      audio_features: {
+        tempo: 188.325
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e7a6'),
+      track_name: 'Believer (Remix)',
+      popularity: 42,
+      artists: [
+        'Ben Woodward'
+      ],
+      audio_features: {
+        tempo: 187.484
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e85d'),
+      track_name: 'Shallow - Acoustic',
+      popularity: 52,
+      artists: [
+        'Tyler Ward',
+        'Madysyn'
+      ],
+      audio_features: {
+        tempo: 187.057
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eaa7'),
+      track_name: 'Clawfoot',
+      popularity: 26,
+      artists: [
+        'Pigeon Pit'
+      ],
+      audio_features: {
+        tempo: 185.147
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e77f'),
+      track_name: 'Brave',
+      popularity: 70,
+      artists: [
+        'Sara Bareilles'
+      ],
+      audio_features: {
+        tempo: 185.063
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ead8'),
+      track_name: 'Rivers',
+      popularity: 26,
+      artists: [
+        'Frank Turner'
+      ],
+      audio_features: {
+        tempo: 183.874
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e953'),
+      track_name: 'Somebody That I Used To Know',
+      popularity: 49,
+      artists: [
+        'Lúc'
+      ],
+      audio_features: {
+        tempo: 183.571
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e8e8'),
+      track_name: 'The Legend of Olog-hai, Pt. 1',
+      popularity: 31,
+      artists: [
+        'The Bridge City Sinners'
+      ],
+      audio_features: {
+        tempo: 182.379
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e88a'),
+      track_name: '太陽さん',
+      popularity: 55,
+      artists: [
+        'Ichiko Aoba'
+      ],
+      audio_features: {
+        tempo: 181.988
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ea0c'),
+      track_name: 'V: Fair Trade Death March',
+      popularity: 27,
+      artists: [
+        'RENT STRIKE'
+      ],
+      audio_features: {
+        tempo: 181.81
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e72c'),
+      track_name: "Can't Help Falling In Love",
+      popularity: 71,
+      artists: [
+        'Kina Grannis'
+      ],
+      audio_features: {
+        tempo: 181.74
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ea58'),
+      track_name: 'Supermarket Flowers',
+      popularity: 45,
+      artists: [
+        'Postcards & Polaroids',
+        'Sad Boy'
+      ],
+      audio_features: {
+        tempo: 180.191
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e96a'),
+      track_name: "Don't Know What I Want",
+      popularity: 24,
+      artists: [
+        'Gabrielle Aplin'
+      ],
+      audio_features: {
+        tempo: 180.075
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eb03'),
+      track_name: 'Make It Easy On Yourself',
+      popularity: 25,
+      artists: [
+        'Gail Blanco'
+      ],
+      audio_features: {
+        tempo: 180.048
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eac7'),
+      track_name: 'Untainted Innocence',
+      popularity: 26,
+      artists: [
+        'Steve Pulvers'
+      ],
+      audio_features: {
+        tempo: 179.941
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e84e'),
+      track_name: '30,000 Feet',
+      popularity: 57,
+      artists: [
+        'Ben Rector'
+      ],
+      audio_features: {
+        tempo: 179.921
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e94e'),
+      track_name: 'Nickel Plated',
+      popularity: 29,
+      artists: [
+        'Get Dead'
+      ],
+      audio_features: {
+        tempo: 179.92
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ea80'),
+      track_name: 'Teenage Dream',
+      popularity: 48,
+      artists: [
+        'Sara Farell'
+      ],
+      audio_features: {
+        tempo: 179.911
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ea61'),
+      track_name: 'Paperweight by Joshua Radin and Schuyler Fisk',
+      popularity: 49,
+      artists: [
+        'Joshua Radin'
+      ],
+      audio_features: {
+        tempo: 179.844
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362eafb'),
+      track_name: 'Cried Like A Baby',
+      popularity: 25,
+      artists: [
+        'Rory Block'
+      ],
+      audio_features: {
+        tempo: 179.76
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362ea2d'),
+      track_name: 'Suitcase',
+      popularity: 46,
+      artists: [
+        'JJ Heller'
+      ],
+      audio_features: {
+        tempo: 179.605
+      }
+    },
+    {
+      _id: ObjectId('6b22d19a7f7fed0e5362e918'),
+      track_name: 'Living My Best Life',
+      popularity: 59,
+      artists: [
+        'Ben Rector'
+      ],
+      audio_features: {
+        tempo: 178.828
+      }
+    }
+  ],
+  genre: 'acoustic',
+  avg_tempo: 119,
+  outlier_threshold: 178.5,
+  outlier_count: 34
+}
+
+=== Завдання 4. Треки для фонової роботи ===
+Усього знайдено: 9324
+Топ-10 за популярністю:
+[
+  {
+    track_name: 'everything i wanted',
+    popularity: 86,
+    explicit: false,
+    track_genre: 'electro',
+    artists: [
+      'Billie Eilish'
+    ],
+    audio_features: {
+      loudness: -14.454,
+      speechiness: 0.0994,
+      instrumentalness: 0.657
+    }
+  },
+  {
+    track_name: 'Clean White Noise - Loopable with no fade',
+    popularity: 85,
+    explicit: false,
+    track_genre: 'sleep',
+    artists: [
+      'White Noise Baby Sleep',
+      'White Noise for Babies'
+    ],
+    audio_features: {
+      loudness: -28.46,
+      speechiness: 0,
+      instrumentalness: 1
+    }
+  },
+  {
+    track_name: 'Experience',
+    popularity: 79,
+    explicit: false,
+    track_genre: 'ambient',
+    artists: [
+      'Ludovico Einaudi',
+      'Daniel Hope',
+      'I Virtuosi Italiani'
+    ],
+    audio_features: {
+      loudness: -10.634,
+      speechiness: 0.0376,
+      instrumentalness: 0.961
+    }
+  },
+  {
+    track_name: 'Experience',
+    popularity: 79,
+    explicit: false,
+    track_genre: 'classical',
+    artists: [
+      'Ludovico Einaudi',
+      'Daniel Hope',
+      'I Virtuosi Italiani'
+    ],
+    audio_features: {
+      loudness: -10.634,
+      speechiness: 0.0376,
+      instrumentalness: 0.961
+    }
+  },
+  {
+    track_name: 'Show Me How',
+    popularity: 79,
+    explicit: false,
+    track_genre: 'indie',
+    artists: [
+      'Men I Trust'
+    ],
+    audio_features: {
+      loudness: -11.997,
+      speechiness: 0.0415,
+      instrumentalness: 0.534
+    }
+  },
+  {
+    track_name: 'Show Me How',
+    popularity: 79,
+    explicit: false,
+    track_genre: 'indie-pop',
+    artists: [
+      'Men I Trust'
+    ],
+    audio_features: {
+      loudness: -11.997,
+      speechiness: 0.0415,
+      instrumentalness: 0.534
+    }
+  },
+  {
+    track_name: 'K.',
+    popularity: 78,
+    explicit: false,
+    track_genre: 'ambient',
+    artists: [
+      'Cigarettes After Sex'
+    ],
+    audio_features: {
+      loudness: -10.261,
+      speechiness: 0.0265,
+      instrumentalness: 0.846
+    }
+  },
+  {
+    track_name: 'K.',
+    popularity: 78,
+    explicit: false,
+    track_genre: 'indie-pop',
+    artists: [
+      'Cigarettes After Sex'
+    ],
+    audio_features: {
+      loudness: -10.261,
+      speechiness: 0.0265,
+      instrumentalness: 0.846
+    }
+  },
+  {
+    track_name: 'K.',
+    popularity: 78,
+    explicit: false,
+    track_genre: 'indie',
+    artists: [
+      'Cigarettes After Sex'
+    ],
+    audio_features: {
+      loudness: -10.261,
+      speechiness: 0.0265,
+      instrumentalness: 0.846
+    }
+  },
+  {
+    track_name: 'i was all over her',
+    popularity: 77,
+    explicit: false,
+    track_genre: 'indie-pop',
+    artists: [
+      'salvia palth'
+    ],
+    audio_features: {
+      loudness: -12.835,
+      speechiness: 0.0292,
+      instrumentalness: 0.853
+    }
+  }
+]
